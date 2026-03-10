@@ -1,4 +1,4 @@
-enum ReimbursementTypeEnum {medicationReimbursement, outpatientProcedureReimbursement, emergencyCareReimbursement}
+enum ReimbursementTypeEnum {medicationReimbursement, outpatientProcedureReimbursement, emergencyCareReimbursement, exams}
 
 extension ReimbursementEnumExtension on ReimbursementTypeEnum {
 
@@ -9,7 +9,9 @@ extension ReimbursementEnumExtension on ReimbursementTypeEnum {
       case ReimbursementTypeEnum.outpatientProcedureReimbursement:
         return 'outpatientProcedureReimbursement'; 
       case ReimbursementTypeEnum.medicationReimbursement:
-        return 'medicationReimbursement';   
+        return 'medicationReimbursement';
+      case  ReimbursementTypeEnum.exams:
+        return 'exams';
     }
   }
 
@@ -20,7 +22,9 @@ extension ReimbursementEnumExtension on ReimbursementTypeEnum {
       case ReimbursementTypeEnum.outpatientProcedureReimbursement:
         return 'Reembolso de Procedimiento Ambulatorio'; 
       case ReimbursementTypeEnum.medicationReimbursement:
-        return 'Reembolso de Medicamento';   
+        return 'Reembolso de Medicamento';
+      case ReimbursementTypeEnum.exams:
+        return 'Examenes';       
     }
   }
 }

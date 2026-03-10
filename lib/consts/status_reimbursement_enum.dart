@@ -14,13 +14,13 @@ extension StatusReimbursementEnumExtension on StatusReimbursementEnum {
       case StatusReimbursementEnum.draft:
         return 'draft';
       case StatusReimbursementEnum.submitted:
-        return 'submitted'; 
+        return 'submitted';
       case StatusReimbursementEnum.underReview:
-        return 'underReview'; 
+        return 'underReview';
       case StatusReimbursementEnum.approved:
         return 'approved';
       case StatusReimbursementEnum.rejected:
-        return 'rejected'; 
+        return 'rejected';
     }
   }
 
@@ -29,14 +29,13 @@ extension StatusReimbursementEnumExtension on StatusReimbursementEnum {
       case StatusReimbursementEnum.draft:
         return 'solicitud en construcción, incompleta, no evaluable';
       case StatusReimbursementEnum.submitted:
-        return 'solicitud radicada, lista para evaluación'; 
+        return 'solicitud radicada, lista para evaluación';
       case StatusReimbursementEnum.underReview:
-        return 'evaluación en curso o en cola de evaluación'; 
+        return 'evaluación en curso o en cola de evaluación';
       case StatusReimbursementEnum.approved:
         return 'decisión final positiva';
       case StatusReimbursementEnum.rejected:
-        return 'decisión final negativa'; 
+        return 'decisión final negativa';
     }
   }
 }
-
